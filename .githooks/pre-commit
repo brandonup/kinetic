@@ -1,0 +1,4 @@
+#!/bin/sh
+# Blocks commits that hold keys, phone numbers or message exports (BRA-79).
+# Installed per clone with: git config core.hooksPath .githooks
+exec python3 -I "$(git rev-parse --show-toplevel)/.githooks/secret_scan.py"

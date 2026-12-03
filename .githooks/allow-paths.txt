@@ -1,0 +1,6 @@
+# Test fixtures where one kind of match is expected (secret-scan, BRA-79 guard).
+# One entry per line: <path or folder/> <rule>, where <rule> is the start of a
+# rule name from secret_scan.py (e.g. 64-hex). Every other rule still applies.
+# Make <rule> specific enough to pick one rule ("A" would cover two). Keep
+# comments on their own lines: a comment after an entry breaks the entry.
+supabase/functions/kinetic-mcp/test-vectors/ 64-hex
